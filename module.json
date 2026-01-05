@@ -1,0 +1,14 @@
+{
+    "name": "Cart",
+    "alias": "cart",
+    "description": "Shopping cart management module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "App\\Modules\\Cart\\Providers\\CartModuleServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
+
